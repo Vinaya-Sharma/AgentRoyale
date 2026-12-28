@@ -7,7 +7,8 @@ Unit tests for AI agents and retrieval layers that browse the web.
 [![Task packs welcome](https://img.shields.io/badge/task%20packs-welcome-0f766e)](CONTRIBUTING.md)
 [![Good first issues](https://img.shields.io/badge/good%20first%20issues-open-a16207)](CONTRIBUTING.md)
 
-**Live site:** https://agentroyale.onrender.com/
+**Overview:** https://lnkd.in/p/gKKQZ5kk 
+**Live site:** https://agentroyale.onrender.com
 
 AI agents now browse, search, scrape, and cite the web. Agent Royale tests whether they return the exact value your workflow asked for, from the source you required.
 
